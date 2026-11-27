@@ -79,7 +79,7 @@ However, the 68020 and 68EC030 boards do require the use of a CPLD device in ord
 | RC203 | Dual MC68230 parallel interface / timer board | |
 | RC204 | 1M ROM & 3M RAM board | Untested but likely replaced with RC209 shortly |
 | RC205 | 68020 PGA processor board | Supports vectored interrupts |
-| RC206 | --68008 PLCC processor board-- | Abandoned |
+| RC206 | ~~68008 PLCC processor board~~ | Abandoned |
 | RC207 | 1M ROM & 1M RAM board - manual BOOT ROM switching | Abandoned - use RC208 instead |
 | RC208 | 1M ROM & 1M RAM board | automatic BOOT ROM switching |
 | RC209 | 1M ROM & 3M RAM board | some SMD devices & automatic BOOT ROM switching |
@@ -109,8 +109,8 @@ I'm trying to keep this global address map as up to date as I can. The current a
 | RC203 | DUAL PI/Ts | 0xD08000..0xD0BFFF | Jumper selectable address range |
 | RC204 | 1M FLASH & 3M RAM | ROM: 0x000000..0x0FFFFF<br>RAM: 0x100000..0x3FFFFF | See note #2 |
 | RC205 | 68020 CPU | MREQ: 0xF80000..0xF9FFFF<br>IORQ: 0xFA0000..0xFBFFFF | Supports vectored interrupts |
-| RC206 | --68008 CPU-- | --TBD-- | |
-| RC207 | --1M FLASH & 1M RAM-- | RAM: 0x000000..0x0FFFFF<br>ROM: 0x700000..0x7FFFFF | See note #3 |
+| RC206 | ~~68008 CPU~~ | ~~TBD~~ | |
+| RC207 | ~~1M FLASH & 1M RAM~~ | RAM: 0x000000..0x0FFFFF<br>ROM: 0x700000..0x7FFFFF | See note #3 |
 | RC208 | 1M FLASH & 1M RAM | RAM: 0x000000..0x0FFFFF<br>ROM: 0x700000..0x7FFFFF | See note #4 |
 | RC209 | 1M FLASH & 3M RAM | RAM: 0x000000..0x2FFFFF<br>ROM: 0x700000..0x7FFFFF | See note #4 |
 | RC210 | 68302 CPU | MREQ: 0xFD0000..0xFDFFFF<br>IORQ: 0xFE0000..0xFEFFFF | Software programmable via /CS3<br>Supports vectored interrupts |
@@ -164,5 +164,5 @@ Whilst many of the TTL logic devices are generally still available as NOS (New O
 
 I've also used AliExpress but a note of caution. It has been my experience that quite a few sellers on AliExpress are claiming that their chips are new devices. In reality these devices have most likely been reclaimed from old scrapped boards and have solder on their pins. My experience with these devices is that they do work as they should but the presence of the solder makes their pins 'sticky'. After several insertions and removals, either the IC socket breaks or a pin breaks off the device. For me, this was particually the case when using EEPROM or FLASH devices and going through the early burn and learn programming process.
 
-Another source of devices is UTSource. However my only 2 experiences with them have been negative and I've closed my account with them. On the first occasion I ordered 3x Motorola MC68340RP16 devices at $14.61 (USD) each, only to then receive an email stating that the price had gone up to $140 (USD) each! My second order for some standard TTL ICs resulted in an email asking for more money too. This seems to be a common issue according to varios reports so I now avoid them.
+Another source of devices is UTSource. However my only 2 experiences with them have been negative and I've closed my account with them. On the first occasion I ordered 3x Motorola MC68340RP16 devices at $14.61 (USD) each, only to then receive an email stating that the price had gone up to $140 (USD) each! My second order for some standard TTL ICs resulted in an email asking for more money too. This seems to be a common issue according to various reports so I now avoid them.
   
