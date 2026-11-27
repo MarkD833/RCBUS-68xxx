@@ -114,6 +114,7 @@ I'm trying to keep this global address map as up to date as I can. The current a
 | RC208 | 1M FLASH & 1M RAM | RAM: 0x000000..0x0FFFFF<br>ROM: 0x700000..0x7FFFFF | See note #4 |
 | RC209 | 1M FLASH & 3M RAM | RAM: 0x000000..0x2FFFFF<br>ROM: 0x700000..0x7FFFFF | See note #4 |
 | RC210 | 68302 CPU | MREQ: 0xFD0000..0xFDFFFF<br>IORQ: 0xFE0000..0xFEFFFF | Software programmable via /CS3<br>Supports vectored interrupts |
+| RC212 | CPLD SPI board | 0xD20000..0xD23FFF |
 | RC215 | 68EC030 CPU | MREQ: 0xF80000..0xF9FFFF<br>IORQ: 0xFA0000..0xFBFFFF | Supports vectored interrupts |
 | RC216 | DUART + MATHS | DUART: 0xD00000..0xD007FF<br>MATHS: 0xD03800..0xD03FFF | Fixed DUART address - See note #1 |
 
