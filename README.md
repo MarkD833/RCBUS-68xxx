@@ -83,6 +83,7 @@ However, the 68020 and 68EC030 boards do require the use of a CPLD device in ord
 | RC207 | 1M ROM & 1M RAM board - manual BOOT ROM switching | Abandoned - use RC208 instead |
 | RC208 | 1M ROM & 1M RAM board | automatic BOOT ROM switching |
 | RC209 | 1M ROM & 3M RAM board | some SMD devices & automatic BOOT ROM switching |
+| RC212 | CPLD SPI board | Hardware SPI board |
 | RC215 | 68EC030 PGA processor board | Supports vectored interrupts |
 | RC216 | SCC68692 DUART + MC68882 Maths coprocessor | Bit banged I2C port |
 
