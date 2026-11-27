@@ -110,7 +110,7 @@ I'm trying to keep this global address map as up to date as I can. The current a
 | RC204 | 1M FLASH & 3M RAM | ROM: 0x000000..0x0FFFFF<br>RAM: 0x100000..0x3FFFFF | See note #2 |
 | RC205 | 68020 CPU | MREQ: 0xF80000..0xF9FFFF<br>IORQ: 0xFA0000..0xFBFFFF | Supports vectored interrupts |
 | RC206 | ~~68008 CPU~~ | ~~TBD~~ | |
-| RC207 | ~~1M FLASH & 1M RAM~~ | RAM: 0x000000..0x0FFFFF<br>ROM: 0x700000..0x7FFFFF | See note #3 |
+| RC207 | ~~1M FLASH & 1M RAM~~ | ~~RAM: 0x000000..0x0FFFFF<br>ROM: 0x700000..0x7FFFFF~~ | ~~See note #3~~ |
 | RC208 | 1M FLASH & 1M RAM | RAM: 0x000000..0x0FFFFF<br>ROM: 0x700000..0x7FFFFF | See note #4 |
 | RC209 | 1M FLASH & 3M RAM | RAM: 0x000000..0x2FFFFF<br>ROM: 0x700000..0x7FFFFF | See note #4 |
 | RC210 | 68302 CPU | MREQ: 0xFD0000..0xFDFFFF<br>IORQ: 0xFE0000..0xFEFFFF | Software programmable via /CS3<br>Supports vectored interrupts |
@@ -119,7 +119,7 @@ I'm trying to keep this global address map as up to date as I can. The current a
 
 1. These boards share the same address range so that the same monitor code can be used with the MC68681 DUARTs on each of the boards.
 2. RAM addresses 0x100000..0x1003FF hold the exception vector table.
-3. ROM is at address 0x000000 until 1st write then RAM at 0x000000 and ROM at 0x700000.
+3. ~~ROM is at address 0x000000 until 1st write then RAM at 0x000000 and ROM at 0x700000.~~
 4. ROM is at address 0x000000 until 4th /AS then RAM at 0x000000 and ROM at 0x700000.
 
 Note: When using the MC68302 CPU board and a modified ROM/RAM board, the ROM devices will initially be mapped to address 0x000000 and selected with the chip select signal /CS0. The MC68302 can then remap /CS0 (and /CS1 for the RAM devices) to an alternate location in the address space. 

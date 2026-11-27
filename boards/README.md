@@ -36,7 +36,7 @@ The series 2 boards are based on my time spent with the series 1 boards and the 
 | RC203 | Dual MC68230 parallel interface / timer board | |
 | RC204 | 1M ROM & 3M RAM board | Untested but likely replaced with RC209 shortly |
 | RC205 | 68020 PGA processor board | Supports vectored interrupts |
-| RC206 | 68008 PLCC processor board | |
+| RC206 | ~~68008 PLCC processor board~~ | Abandoned |
 | RC207 | 1M ROM & 1M RAM board - manual BOOT ROM switching | Abandoned - use RC208 instead |
 | RC208 | 1M ROM & 1M RAM board - automatic BOOT ROM switching | |
 | RC209 | 1M ROM & 3M RAM board - automatic BOOT ROM switching | |
