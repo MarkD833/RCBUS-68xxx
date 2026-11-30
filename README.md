@@ -77,10 +77,10 @@ However, the 68020 and 68EC030 boards do require the use of a CPLD device in ord
 | RC201 | 68000 PLCC processor board | Supports vectored interrupts |
 | RC202 | SCC68692 DUART board | Bit banged SPI & I2C ports |
 | RC203 | Dual MC68230 parallel interface / timer board | |
-| RC204 | 1M ROM & 3M RAM board | Untested but likely replaced with RC209 shortly |
+| RC204 | ~~1M ROM & 3M RAM board~~ | Abandoned - use RC209 instead |
 | RC205 | 68020 PGA processor board | Supports vectored interrupts |
 | RC206 | ~~68008 PLCC processor board~~ | Abandoned |
-| RC207 | 1M ROM & 1M RAM board - manual BOOT ROM switching | Abandoned - use RC208 instead |
+| RC207 | ~~1M ROM & 1M RAM board - manual BOOT ROM switching~~ | Abandoned - use RC208 instead |
 | RC208 | 1M ROM & 1M RAM board | automatic BOOT ROM switching |
 | RC209 | 1M ROM & 3M RAM board | some SMD devices & automatic BOOT ROM switching |
 | RC212 | CPLD SPI board | Hardware SPI board |
