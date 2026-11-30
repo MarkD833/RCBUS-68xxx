@@ -1,0 +1,11 @@
+Reference,Value,Footprint,Qty,Description
+"C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13",100n,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,13,Unpolarized ceramic capacitor
+J1,RCBus_80PIN_68000,MyLibrary2023:RCBus_80p_Medium,1,"Generic connector, double row, 02x40, right angle"
+"J2,J3",Conn_01x03,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,2,"Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+U1,74LS125,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,1,Quad buffer 3-State outputs
+U2,74LS139,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,1,"Dual Decoder 1 of 4, Active low outputs"
+"U3,U4",AM29F040B,Package_LCC:PLCC-32_THT-Socket,2,AMD 512k x 8 Flash ROM
+U5,74LS138,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,1,Decoder 3 to 8 active low outputs
+"U6,U7,U8,U9,U10,U11",AS6C4008-55PCN,Package_SO:SOP-32_11.305x20.495mm_P1.27mm,6,"512K x 8 Low Power CMOS RAM, DIP-32"
+U12,74LS32,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,1,Quad 2-input OR
+U13,74LS165,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,1,"Shift Register 8-bit, parallel load"
