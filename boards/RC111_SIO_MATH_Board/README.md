@@ -1,6 +1,6 @@
 # Serial I/O & Maths Coprocessor Board
 
-**NOTE*:** Work on this board has been abandoned after the success of RC216.
+**NOTE:** Work on this board has been abandoned after the success of RC216.
 
 Still at the prototyping stage so just a 3D render at the moment.
 
