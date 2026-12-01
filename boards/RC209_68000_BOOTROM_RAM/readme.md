@@ -3,9 +3,11 @@
 ![](../../images/RC209_1.JPG)
 
 # Details
-This is my RC209 BOOT ROM & RAM board and it is designed to plug into an RCBus-80 backplane with support for 1M ROM (via 2x AM29F040 FLASH chips) and 3M RAM (via 6x Toshiba TC554001 SRAMs). The FLASH chips and SRAMs are used as a pair to allow 16-bit wide memory accesses.
+This is my RC209 BOOT ROM & RAM board and it is designed to plug into an RCBus-80 backplane with support for 1M ROM (via 2x AM29F040 FLASH chips) and 3M RAM (via 6x Toshiba TC554001 SRAMs). I intend to build another board using Alliance Semiconductors AS6C4008 devices to confirm they can be used instead of the Toshiba devices. The FLASH chips and SRAMs are used as a pair to allow 16-bit wide memory accesses.
 
 This board is an enhanced version of my earlier RC208 board. This board presents the flash memory at address 0x000000 at reset and disables access to the RAM. After 4 address strobes, the flash memory is automatically moved up to address 0x700000 and the RAM becomes available at address 0x000000.
+
+**NOTE:** If you are ordering this board from JLCPCB, then I strongly suggest you order the matching SMD stencil as well if you have access to a hot plate or SMD hot air rework station.
 
 ## Address Decoding
 The address decoding is carried out by a 74LS138 that divides the lower 8Mb of memory space into eight 1Mb blocks.

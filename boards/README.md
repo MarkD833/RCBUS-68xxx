@@ -6,7 +6,7 @@ These folders contain the KiCad (v8/v9/v10) design files for the various RCBus 6
 
 The series 1 boards are my first attempt at a 68000 based RCBus-80 system. Processor boards support autovectored interrupts only.
 
-**NOTE:** The series 1 boards have been largly superseeded by the series 2 boards as my knowledge expanded and have generally been superseeded by the RC2xx series 2 boards.
+**NOTE:** The series 1 boards have been largly superseeded by the series 2 boards (RC2xx) as my knowledge expanded.
 
 | ID | Description | Notes |
 | :---- | :---- | :---- |
@@ -50,7 +50,7 @@ Several of the series 2 boards are now working and I've put details in their res
 ## Notes
 Make sure to look at the readme files in each board folder as they will detail any errors and corrections I've noticed so far as well as any thoughts on future enhancements etc.
 
-A minimal series 2 system using a 68000, 68010, 68020 or 68EC030 processor requires an RC208 ROM/RAM board and a series 2 serial I/O board.
+A minimal series 2 system using a 68000, 68010, 68020 or 68EC030 processor requires an RC208 (or RC209) ROM/RAM board and a series 2 serial I/O board.
 
 A minimal 68302 system would comprise of a 68302 CPU board and a ROM/RAM board.
 
