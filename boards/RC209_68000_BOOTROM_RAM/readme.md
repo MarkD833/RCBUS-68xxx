@@ -48,7 +48,8 @@ Finally, set the jumpers for on-board or off-board chip select for your specific
 Note that RAM banks #1 & #2 are hard wired to be decoded on board using address ranges 0x100000..0x1FFFFF and 0x200000..0x2FFFFF.
 
 # Errors
-+ The silk screen printing for the RAM /CS INT/EXT jumper incorrectly shows bank #3 instead of bank #0.
++ The silk screen printing for the RAM /CS INT/EXT jumper shows bank #3 - should be bank #0.
++ Need to identify which ROM file from EASy68K goes in which PLCC socket.
 
 # History
 + v1.0 - initial design
