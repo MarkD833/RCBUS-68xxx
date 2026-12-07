@@ -54,8 +54,8 @@ If the version of my MC68302 monitor is used that can remap the /CS0 and /CS1 ch
   + 68008: Solder pads 1-2
 
 # Errors
-None so far.
-
++ v1.0 Board
+  + The silkscreen printing on the rear of the board for solder jumper JP1 is incorrect. The correct setting for JP1 is 1-2 for a 68008 or 2-3 for a 68000 (or 68020 or 68EC030).
 # History
 + v1.1 - rear silkscreen correction for JP1
 + v1.0 - initial design
