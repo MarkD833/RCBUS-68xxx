@@ -48,7 +48,7 @@ These boards are based around my intial experimentation with an MC68000 ecosyste
 
 There are no programable logic devices (PALs, GALs, CPLDs etc) in my series 1 designs. The only programmable devices are the 2 EEPROMs containing my own simple monitor program and optionally CP/M-68K v1.3 and EhBASIC.
 
-**NOTE:** The series 1 boards have been largly superseeded by the series 2 boards as my knowledge expanded.
+**NOTE:** The series 1 boards have been superseeded by the series 2 boards as my knowledge expanded. Going forward, my software examples will now concentrate on the series 2 boards.
 
 | ID | Type | Description |
 | :---- | :---- | :---- |
@@ -106,6 +106,7 @@ I'm trying to keep this global address map as up to date as I can. The current a
 | RC109 | DUART & MFP | 0xD00000..0xD03FFF | Jumper selectable address range - See note #1|
 | RC110 | 68020 CPU | TBD | |
 | RC111 | DUART & MATH | TBD | Jumper selectable address range - See note #1 |
+| RC200 | 8-Slot RCBus Backplane | LEDs & Buttons: I/O address 0x00<br>CompactFlash: I/O addresses 0x10..0x17 | See Steve Cousin's [SC719](https://smallcomputercentral.com/rcbus/sc700-series/sc719-rcbus-digital-i-o-module/) and [SC729](https://smallcomputercentral.com/rcbus/sc700-series/sc729-rcbus-compact-flash-module/) for more details. |
 | RC201 | 68000 CPU | MREQ: 0xF80000..0xF9FFFF<br>IORQ: 0xFA0000..0xFBFFFF | Supports vectored interrupts |
 | RC202 | DUART | 0xD00000..0xD027FF | Jumper selectable address range - See note #1 |
 | RC203 | DUAL PI/Ts | 0xD08000..0xD0BFFF | Jumper selectable address range |
@@ -117,6 +118,7 @@ I'm trying to keep this global address map as up to date as I can. The current a
 | RC209 | 1M FLASH & 3M RAM | RAM: 0x000000..0x2FFFFF<br>ROM: 0x700000..0x7FFFFF | See note #4 |
 | RC210 | 68302 CPU | MREQ: 0xFD0000..0xFDFFFF<br>IORQ: 0xFE0000..0xFEFFFF | Software programmable via /CS3<br>Supports vectored interrupts |
 | RC212 | CPLD SPI board | 0xD20000..0xD23FFF |
+| RC214 | 8-Slot RCBus Backplane | LEDs & Buttons: I/O address 0x00<br>CompactFlash: I/O addresses 0x10..0x17 | See Steve Cousin's [SC719](https://smallcomputercentral.com/rcbus/sc700-series/sc719-rcbus-digital-i-o-module/) and [SC729](https://smallcomputercentral.com/rcbus/sc700-series/sc729-rcbus-compact-flash-module/) for more details. |
 | RC215 | 68EC030 CPU | MREQ: 0xF80000..0xF9FFFF<br>IORQ: 0xFA0000..0xFBFFFF | Supports vectored interrupts |
 | RC216 | DUART + MATHS | DUART: 0xD00000..0xD007FF<br>MATHS: 0xD03800..0xD03FFF | Fixed DUART address - See note #1 |
 
