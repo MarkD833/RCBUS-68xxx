@@ -28,7 +28,7 @@ Depending on your choice of LED colours, the associated current limiting resisto
 The 2x20 header for the CompactFlash adapter can be a standard 2x20 0.1in (2.54mm) pin header or you can use a 2x20 shrouded IDC connector with ejector levers. The latter provides keying to avoid inserting the CompactFlash adapter the wrong way round and ejector levers to avoid bending pins.
 
 # Jumpers
-I have replicated some of the jumperd that Steve provides on his SC701.
+I have replicated some of the jumpers that Steve provides on his SC701 whilst removing a lot of the signal jumpers that the SC701 and my RC200 board provided as my RCBus 68000 design requres those signals to pass straight through from one backplane connector to the next.
 
 J11 should normally have a jumper fitted to connect the DS1233 reset signal to the backplane.
 
