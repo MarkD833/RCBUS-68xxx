@@ -11,7 +11,7 @@ There are two s-record files containing rcMON68K v1.5, CP/M-68K v1.3 & EhBASIC v
 + MON68Kv1.5+CCP+BIOS+BASIC-115200.s68 uses a 115200 baud serial port and can be used with one of the Philips high speed DUART chips configured to run in the test mode.
 
 ## Pre-built RC2xx files
-There's a s-record file containing a modified rcMON68K v2.2, CP/M-68K v1.3 & EhBASIC v3.54. This build is for the RC201 68000 board with RC208 memory board only. It is called MON68Kv2.2+CCP+BIOS+BASIC-38400.s68 and only runs at 38400 baud with no flow control.
+There's a s-record file containing a modified rcMON68K v2.2, CP/M-68K v1.3 & EhBASIC v3.54. This build is for the RC201 68000 board with RC208 memory board only. It is called MON68Kv2.2+CCP+BIOS+BASIC-38400.s68 and only runs at 38400 baud with no flow control. Note that this build does not run on a 68010, 68020 or 68030 processor.
 
 
 **NOTE:** The standard rcMON68K v2.x monitor now uses the CTS signal to control the flow of data from the host PC. In order to use hardware flow control, the solder jumper JP2 on the rear of the SIO board needs to be bridged to allow the DUART OP0 signal to control the CTS signal. The serial receive routines are now interrupt driven and require the IRQ2 jumper to be fitted on the SIO board.
